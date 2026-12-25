@@ -21,4 +21,4 @@ The shift-register version has only been tested with pattern 1011 so far.
 
 ## Credits
 
-I used an AI tutor for the shift-register method and most of the testbench code. The FSM, the expected outputs and the bug tests are mine.
+The FSM, the expected outputs and the bug tests are mine. I learned the shift-register method from an AI tutor and had its help with the testbench.
