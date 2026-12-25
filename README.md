@@ -15,6 +15,10 @@ Detects the bit sequence 1011 in a serial input, one bit per clock, overlapping 
 
 The shift-register version has only been tested with pattern 1011 so far.
 
+![Waveform for input 1011011](seq_waveform.png)
+
+Input 1011011: the output goes high twice, because the 4th bit ends one match and starts the next.
+
 ## Run
 
     iverilog -Wall -o sim seq_mealy.v seq_universal.v tb_seq.v && vvp sim
